@@ -21,6 +21,7 @@ energy companies in the UAE, Kuwait, Iraq and Congo, functional and technical.
 |---|---|---|
 | [**odoo-gold-retail**](https://github.com/Bassel-Nubiaa/odoo-gold-retail) | Multi-customer dropship from one purchase order, and customer invoices netted against the same customer's open bills. 2 modules, 50 automated tests | 18.0 |
 | [**odoo-multi-site-delivery**](https://github.com/Bassel-Nubiaa/odoo-multi-site-delivery) | Deliveries to land sites: a source and a driver per order line, and a shipping review before confirmation | 17.0 |
+| [**odoo-travel-services**](https://github.com/Bassel-Nubiaa/odoo-travel-services) | Service applications for a travel agency: sales and purchase orders, VAT on margin, partners' running balances and a printed statement of account. 1 module, 91 automated tests | 18.0 |
 
 Every module is built through inheritance, with no changes to Odoo's core code.
 
